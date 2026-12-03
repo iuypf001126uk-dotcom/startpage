@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "scan_done"
+    "step": "room_enter"
   },
-  "ts": 1796332688.559556,
+  "ts": 1796332691.701792,
   "type": "crumb",
   "v": "1.1.7",
   "diag": {
@@ -44,10 +44,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "config_applied",
-        "ts": 1796332049.406581
-      },
-      {
         "step": "settings_open",
         "ts": 1796332050.4332051
       },
@@ -82,6 +78,10 @@
       {
         "step": "scan_done",
         "ts": 1796332688.55882
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796332691.701349
       }
     ],
     "nativeRoute": true,
