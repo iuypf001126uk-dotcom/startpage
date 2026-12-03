@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "room_enter"
   },
-  "ts": 1796333971.00288,
+  "ts": 1796333974.2351542,
   "type": "crumb",
   "v": "1.1.8",
   "diag": {
@@ -44,14 +44,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "config_applied",
-        "ts": 1796333949.730928
-      },
-      {
-        "step": "popup_shown",
-        "ts": 1796333952.348428
-      },
-      {
         "step": "popup_enable",
         "ts": 1796333954.405272
       },
@@ -82,12 +74,19 @@
       {
         "step": "config_applied",
         "ts": 1796333971.001291
+      },
+      {
+        "step": "scan_done",
+        "ts": 1796333972.2179189
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796333974.23463
       }
     ],
     "nativeRoute": true,
     "skipClasses": [
       "IESLiveSendPropsGiftPiperHandler",
-      "IESLiveGiftPanelViewModelSendGiftHelper",
       "IESLiveGiveGiftStore"
     ],
     "fakeGift": true,
