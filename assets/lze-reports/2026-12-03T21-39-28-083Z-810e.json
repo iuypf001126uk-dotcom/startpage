@@ -1,0 +1,101 @@
+{
+  "event": {
+    "step": "launch"
+  },
+  "ts": 1796333964.758316,
+  "type": "crumb",
+  "v": "1.1.8",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "price_done",
+        "ts": 1796332725.674098
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332725.675801
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332725.6761909
+      },
+      {
+        "step": "launch",
+        "ts": 1796333949.730174
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796333949.730928
+      },
+      {
+        "step": "popup_shown",
+        "ts": 1796333952.348428
+      },
+      {
+        "step": "popup_enable",
+        "ts": 1796333954.405272
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796333956.004076
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796333959.6830192
+      },
+      {
+        "step": "launch",
+        "ts": 1796333964.757915
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 4,
+    "panelCheckSet": [
+      "Helper.hasPlentyDiamand:",
+      "GroupItem.hasPlentyDiamand:",
+      "Helper.p_shouldSkipDiamondCheck"
+    ]
+  }
+}
