@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "room_enter"
   },
-  "ts": 1796335558.32323,
+  "ts": 1796335565.003,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,14 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "room_enter",
-        "ts": 1796333974.23463
-      },
-      {
-        "step": "launch",
-        "ts": 1796334340.702347
-      },
-      {
         "step": "config_applied",
         "ts": 1796334340.703411
       },
@@ -84,6 +76,14 @@
       {
         "step": "config_applied",
         "ts": 1796335558.3228478
+      },
+      {
+        "step": "scan_done",
+        "ts": 1796335564.384779
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796335565.002336
       }
     ],
     "panelCheckSkipped": [
