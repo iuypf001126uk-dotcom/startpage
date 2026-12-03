@@ -1,0 +1,96 @@
+{
+  "event": {
+    "step": "price_done"
+  },
+  "ts": 1796332705.631834,
+  "type": "crumb",
+  "v": "1.1.7",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "hook_enter",
+        "ts": 1796332698.752739
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332698.754123
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332698.757519
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332698.7584949
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332703.938641
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332703.939488
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332703.9411821
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332703.941677
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332705.630293
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332705.631359
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 3
+  }
+}
