@@ -1,0 +1,100 @@
+{
+  "event": {
+    "step": "config_applied"
+  },
+  "ts": 1796334347.43929,
+  "type": "crumb",
+  "v": "1.1.8",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "launch",
+        "ts": 1796333964.757915
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796333964.7587261
+      },
+      {
+        "step": "popup_shown",
+        "ts": 1796333967.4044762
+      },
+      {
+        "step": "popup_enable",
+        "ts": 1796333968.9279041
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796333971.001291
+      },
+      {
+        "step": "scan_done",
+        "ts": 1796333972.2179189
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796333974.23463
+      },
+      {
+        "step": "launch",
+        "ts": 1796334340.702347
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796334340.703411
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796334347.437926
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 4,
+    "panelCheckSet": [
+      "Helper.hasPlentyDiamand:",
+      "GroupItem.hasPlentyDiamand:",
+      "Helper.p_shouldSkipDiamondCheck"
+    ]
+  }
+}
