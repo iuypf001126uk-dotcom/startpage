@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "effect_shown"
+    "step": "hook_enter"
   },
-  "ts": 1796331790.1236,
+  "ts": 1796331790.1210341,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -43,6 +43,14 @@
     "diamondClasses": 3,
     "crumbs": [
       {
+        "step": "account_done",
+        "ts": 1796331782.006767
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331785.5552711
+      },
+      {
         "step": "price_done",
         "ts": 1796331785.55651
       },
@@ -73,14 +81,6 @@
       {
         "step": "hook_enter",
         "ts": 1796331790.1204991
-      },
-      {
-        "step": "price_done",
-        "ts": 1796331790.121307
-      },
-      {
-        "step": "effect_shown",
-        "ts": 1796331790.1232328
       }
     ],
     "nativeRoute": true,
