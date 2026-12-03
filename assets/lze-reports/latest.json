@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "settings_open"
+    "step": "config_applied"
   },
-  "ts": 1796335629.776592,
+  "ts": 1796335640.307722,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,14 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "price_done",
-        "ts": 1796335608.161861
-      },
-      {
-        "step": "effect_shown",
-        "ts": 1796335608.163506
-      },
-      {
         "step": "account_done",
         "ts": 1796335608.164679
       },
@@ -84,6 +76,14 @@
       {
         "step": "settings_open",
         "ts": 1796335629.775609
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796335631.3461208
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796335640.306325
       }
     ],
     "panelCheckSkipped": [
