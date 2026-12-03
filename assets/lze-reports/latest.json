@@ -1,17 +1,9 @@
 {
   "event": {
-    "result": "fake_ok",
-    "giftID": 463,
-    "reason": "no_dispatch_method",
-    "balanceAfter": 9990000,
-    "price": 0,
-    "routeBReason": "route_b_no_dispatch",
-    "callbackSkipped": true,
-    "callbackSig": "v36@?0B8@\"GiftSendResponse_Data\"12@\"NSDictionary\"20@\"NSError\"28",
-    "route": "S"
+    "step": "effect_shown"
   },
-  "ts": 1796332696.7025661,
-  "type": "gift",
+  "ts": 1796332698.758223,
+  "type": "crumb",
   "v": "1.1.7",
   "diag": {
     "panelProbes": [],
@@ -53,18 +45,6 @@
     "crumbs": [
       {
         "step": "config_applied",
-        "ts": 1796332679.8660522
-      },
-      {
-        "step": "popup_shown",
-        "ts": 1796332682.5545502
-      },
-      {
-        "step": "popup_enable",
-        "ts": 1796332683.99619
-      },
-      {
-        "step": "config_applied",
         "ts": 1796332686.6813269
       },
       {
@@ -90,6 +70,18 @@
       {
         "step": "account_done",
         "ts": 1796332696.702276
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332698.752739
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332698.754123
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332698.757519
       }
     ],
     "nativeRoute": true,
