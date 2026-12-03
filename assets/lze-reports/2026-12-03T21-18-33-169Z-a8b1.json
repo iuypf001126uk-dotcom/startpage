@@ -1,0 +1,96 @@
+{
+  "event": {
+    "step": "account_done"
+  },
+  "ts": 1796332712.2321439,
+  "type": "crumb",
+  "v": "1.1.7",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "effect_shown",
+        "ts": 1796332711.879685
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332711.880598
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332712.059366
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332712.06081
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332712.0634599
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332712.06445
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332712.229927
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332712.230552
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332712.2315211
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332712.231851
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 3
+  }
+}
