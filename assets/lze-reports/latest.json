@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "hook_enter"
+    "step": "effect_shown"
   },
-  "ts": 1796335652.919699,
+  "ts": 1796335665.4670792,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,44 +46,44 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
+        "step": "account_done",
+        "ts": 1796335665.134109
+      },
+      {
         "step": "callback_done",
-        "ts": 1796335608.168099
+        "ts": 1796335665.137126
       },
       {
         "step": "hook_enter",
-        "ts": 1796335623.4029799
+        "ts": 1796335665.296742
       },
       {
         "step": "price_done",
-        "ts": 1796335623.404613
+        "ts": 1796335665.298046
       },
       {
         "step": "effect_shown",
-        "ts": 1796335623.4065552
+        "ts": 1796335665.299532
       },
       {
         "step": "account_done",
-        "ts": 1796335623.407463
+        "ts": 1796335665.300703
       },
       {
         "step": "callback_done",
-        "ts": 1796335623.40998
-      },
-      {
-        "step": "settings_open",
-        "ts": 1796335629.775609
-      },
-      {
-        "step": "config_applied",
-        "ts": 1796335631.3461208
-      },
-      {
-        "step": "config_applied",
-        "ts": 1796335640.306325
+        "ts": 1796335665.304143
       },
       {
         "step": "hook_enter",
-        "ts": 1796335652.918689
+        "ts": 1796335665.463344
+      },
+      {
+        "step": "price_done",
+        "ts": 1796335665.464761
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796335665.4663758
       }
     ],
     "panelCheckSkipped": [
