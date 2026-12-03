@@ -1,0 +1,21 @@
+{
+  "event": {
+    "price": 0,
+    "giftID": 436,
+    "result": "fellthrough_original"
+  },
+  "ts": 1796329232.556926,
+  "type": "gift",
+  "v": "1.1.2",
+  "diag": {
+    "sendGift": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "diamondClasses": 3,
+    "scanned": true
+  }
+}
