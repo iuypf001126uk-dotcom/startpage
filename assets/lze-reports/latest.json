@@ -1,10 +1,10 @@
 {
   "event": {
-    "step": "price_done"
+    "step": "launch"
   },
-  "ts": 1796332717.4647741,
+  "ts": 1796333949.730418,
   "type": "crumb",
-  "v": "1.1.7",
+  "v": "1.1.8",
   "diag": {
     "panelProbes": [],
     "implMethods": [],
@@ -44,44 +44,44 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
+        "step": "account_done",
+        "ts": 1796332718.833479
+      },
+      {
         "step": "hook_enter",
-        "ts": 1796332717.051975
+        "ts": 1796332719.023357
       },
       {
         "step": "price_done",
-        "ts": 1796332717.052784
+        "ts": 1796332719.0240831
       },
       {
         "step": "effect_shown",
-        "ts": 1796332717.053934
+        "ts": 1796332719.025243
       },
       {
         "step": "account_done",
-        "ts": 1796332717.054349
+        "ts": 1796332719.025641
       },
       {
         "step": "hook_enter",
-        "ts": 1796332717.269979
+        "ts": 1796332725.673445
       },
       {
         "step": "price_done",
-        "ts": 1796332717.270788
+        "ts": 1796332725.674098
       },
       {
         "step": "effect_shown",
-        "ts": 1796332717.272239
+        "ts": 1796332725.675801
       },
       {
         "step": "account_done",
-        "ts": 1796332717.272768
+        "ts": 1796332725.6761909
       },
       {
-        "step": "hook_enter",
-        "ts": 1796332717.462626
-      },
-      {
-        "step": "price_done",
-        "ts": 1796332717.464015
+        "step": "launch",
+        "ts": 1796333949.730174
       }
     ],
     "nativeRoute": true,
@@ -91,6 +91,7 @@
       "IESLiveGiveGiftStore"
     ],
     "fakeGift": true,
-    "appliedConfigVersion": 3
+    "appliedConfigVersion": 3,
+    "panelCheckSet": []
   }
 }
