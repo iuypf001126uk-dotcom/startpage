@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "popup_enable"
   },
-  "ts": 1796331771.547159,
+  "ts": 1796331772.310566,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -57,6 +57,10 @@
       {
         "step": "config_applied",
         "ts": 1796331771.5467649
+      },
+      {
+        "step": "popup_enable",
+        "ts": 1796331772.310305
       }
     ],
     "nativeRoute": true,
