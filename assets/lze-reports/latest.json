@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "launch"
+    "step": "config_applied"
   },
-  "ts": 1796331764.837277,
+  "ts": 1796331771.547159,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -45,6 +45,18 @@
       {
         "step": "launch",
         "ts": 1796331764.836957
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796331764.837719
+      },
+      {
+        "step": "popup_shown",
+        "ts": 1796331767.823997
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796331771.5467649
       }
     ],
     "nativeRoute": true,
@@ -54,6 +66,6 @@
       "IESLiveGiveGiftStore"
     ],
     "fakeGift": true,
-    "appliedConfigVersion": 1
+    "appliedConfigVersion": 2
   }
 }
