@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "popup_enable"
   },
-  "ts": 1796335551.6281462,
+  "ts": 1796335555.844604,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,14 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "popup_enable",
-        "ts": 1796333968.9279041
-      },
-      {
-        "step": "config_applied",
-        "ts": 1796333971.001291
-      },
-      {
         "step": "scan_done",
         "ts": 1796333972.2179189
       },
@@ -84,9 +76,22 @@
       {
         "step": "config_applied",
         "ts": 1796335551.627703
+      },
+      {
+        "step": "popup_shown",
+        "ts": 1796335554.311592
+      },
+      {
+        "step": "popup_enable",
+        "ts": 1796335555.843961
       }
     ],
-    "panelCheckSkipped": [],
+    "panelCheckSkipped": [
+      "Helper.hasPlentyDiamand::sig",
+      "GroupItem.hasPlentyDiamand::sig",
+      "Helper.showLackOfBanlance::absent",
+      "Helper.realToConsumeDiamond:absent"
+    ],
     "nativeRoute": true,
     "skipClasses": [
       "IESLiveSendPropsGiftPiperHandler",
