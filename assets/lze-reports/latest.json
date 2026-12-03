@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "room_enter"
+    "step": "checkset_called:skipDiamondCheck"
   },
-  "ts": 1796335565.003,
+  "ts": 1796335569.111333,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -47,10 +47,6 @@
     "crumbs": [
       {
         "step": "config_applied",
-        "ts": 1796334340.703411
-      },
-      {
-        "step": "config_applied",
         "ts": 1796334347.437926
       },
       {
@@ -84,6 +80,10 @@
       {
         "step": "room_enter",
         "ts": 1796335565.002336
+      },
+      {
+        "step": "checkset_called:skipDiamondCheck",
+        "ts": 1796335569.111021
       }
     ],
     "panelCheckSkipped": [
