@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "hook_enter"
   },
-  "ts": 1796336834.573621,
+  "ts": 1796336847.421053,
   "type": "crumb",
   "v": "1.2.0",
   "diag": {
@@ -46,10 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "account_done",
-        "ts": 1796336826.370368
-      },
-      {
         "step": "callback_done",
         "ts": 1796336826.371686
       },
@@ -84,6 +80,10 @@
       {
         "step": "config_applied",
         "ts": 1796336834.572768
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796336847.420505
       }
     ],
     "panelCheckSkipped": [
