@@ -1,9 +1,16 @@
 {
   "event": {
-    "step": "config_applied"
+    "result": "fake_ok",
+    "giftID": 10449,
+    "reason": "no_dispatch_method",
+    "balanceAfter": 109999992,
+    "price": 0,
+    "routeBReason": "route_b_no_dispatch",
+    "callbackSkipped": true,
+    "route": "S"
   },
-  "ts": 1796331807.90371,
-  "type": "crumb",
+  "ts": 1796331834.2970948,
+  "type": "gift",
   "v": "1.1.6",
   "diag": {
     "panelProbes": [],
@@ -43,44 +50,44 @@
     "diamondClasses": 3,
     "crumbs": [
       {
-        "step": "price_done",
-        "ts": 1796331800.0966148
-      },
-      {
         "step": "effect_shown",
-        "ts": 1796331800.0977921
+        "ts": 1796331833.912036
       },
       {
         "step": "account_done",
-        "ts": 1796331800.098249
+        "ts": 1796331833.912857
       },
       {
         "step": "hook_enter",
-        "ts": 1796331800.2815151
+        "ts": 1796331834.105435
       },
       {
         "step": "price_done",
-        "ts": 1796331800.2825441
+        "ts": 1796331834.106522
       },
       {
         "step": "effect_shown",
-        "ts": 1796331800.284056
+        "ts": 1796331834.108984
       },
       {
         "step": "account_done",
-        "ts": 1796331800.28458
+        "ts": 1796331834.110052
       },
       {
-        "step": "settings_open",
-        "ts": 1796331802.339051
+        "step": "hook_enter",
+        "ts": 1796331834.290961
       },
       {
-        "step": "config_applied",
-        "ts": 1796331803.4099731
+        "step": "price_done",
+        "ts": 1796331834.292426
       },
       {
-        "step": "config_applied",
-        "ts": 1796331807.902473
+        "step": "effect_shown",
+        "ts": 1796331834.295354
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331834.2962341
       }
     ],
     "nativeRoute": true,
