@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "launch"
   },
-  "ts": 1796331764.838032,
+  "ts": 1796331764.837277,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -45,10 +45,6 @@
       {
         "step": "launch",
         "ts": 1796331764.836957
-      },
-      {
-        "step": "config_applied",
-        "ts": 1796331764.837719
       }
     ],
     "nativeRoute": true,
