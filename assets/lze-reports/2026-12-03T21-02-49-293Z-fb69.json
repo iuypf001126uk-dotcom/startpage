@@ -1,0 +1,59 @@
+{
+  "event": {
+    "step": "launch"
+  },
+  "ts": 1796331764.837277,
+  "type": "crumb",
+  "v": "1.1.6",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "crumbs": [
+      {
+        "step": "launch",
+        "ts": 1796331764.836957
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 1
+  }
+}
