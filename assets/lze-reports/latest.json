@@ -1,9 +1,6 @@
 {
-  "event": {
-    "step": "scan_done"
-  },
-  "ts": 1796336801.34243,
-  "type": "crumb",
+  "ts": 1796336801.3429132,
+  "type": "diag",
   "v": "1.2.0",
   "diag": {
     "panelProbes": [],
