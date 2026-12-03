@@ -1,0 +1,404 @@
+{
+  "event": {
+    "step": "callback_done"
+  },
+  "ts": 1796336818.03849,
+  "type": "crumb",
+  "v": "1.2.0",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "panelHook": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true,
+      "panelCheckSet": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "hook_enter",
+        "ts": 1796336817.6494288
+      },
+      {
+        "step": "price_done",
+        "ts": 1796336817.649911
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796336817.6503139
+      },
+      {
+        "step": "account_done",
+        "ts": 1796336817.6505961
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796336817.651527
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796336818.033911
+      },
+      {
+        "step": "price_done",
+        "ts": 1796336818.0348911
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796336818.035806
+      },
+      {
+        "step": "account_done",
+        "ts": 1796336818.03645
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796336818.038148
+      }
+    ],
+    "panelCheckSkipped": [
+      "Helper.hasPlentyDiamand::sig",
+      "GroupItem.hasPlentyDiamand::sig",
+      "Helper.showLackOfBanlance::absent",
+      "Helper.realToConsumeDiamond:absent",
+      "IESLiveSpeedSlotSpeedGiftHolder.showLackOfBanlance:sig",
+      "IESLiveFantasticGiftGroupSelectionListItem.showLackOfBanlance::sig"
+    ],
+    "checkMethodMap": [
+      {
+        "cls": "IESLiveSpeedSlotSpeedGiftHolder",
+        "args": [],
+        "sel": "showLackOfBanlance",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveSpeedGiftResourceSet",
+        "args": [
+          "Q"
+        ],
+        "sel": "setDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveLuckyBoxServiceManager",
+        "args": [
+          "@"
+        ],
+        "sel": "updateDiamondCountForTempState:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveLuckyBoxShotTouchItemModel",
+        "args": [
+          "@"
+        ],
+        "sel": "setDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveGiftFragmentViewModel",
+        "args": [
+          "@?"
+        ],
+        "sel": "setLackOfBalance:",
+        "ret": "v"
+      },
+      {
+        "cls": "HTSLiveGiftItem",
+        "args": [],
+        "sel": "realToConsumeDiamond",
+        "ret": "Q"
+      },
+      {
+        "cls": "IESLiveGiveGiftRecord",
+        "args": [],
+        "sel": "recentDiamondCount",
+        "ret": "q"
+      },
+      {
+        "cls": "IESLiveGiveGiftRecord",
+        "args": [
+          "q"
+        ],
+        "sel": "setRecentDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveGiveGiftSeriesInfo",
+        "args": [],
+        "sel": "totalDiamondCount",
+        "ret": "@"
+      },
+      {
+        "cls": "IESLiveGiveGiftSeriesInfo",
+        "args": [
+          "@"
+        ],
+        "sel": "setTotalDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "AWELiveUrgeGiftInfoModelWrapper",
+        "args": [
+          "q"
+        ],
+        "sel": "setDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "AWELiveDonateUrgeStateServiceImpl",
+        "args": [],
+        "sel": "openChargePanelOnDonateLackOfMoney",
+        "ret": "v"
+      },
+      {
+        "cls": "_IDSGroupSession",
+        "args": [],
+        "sel": "requiredLackOfCapabilities",
+        "ret": "@"
+      },
+      {
+        "cls": "_IDSGroupSession",
+        "args": [
+          "@",
+          "@"
+        ],
+        "sel": "setRequiredCapabilities:requiredLackOfCapabilities:",
+        "ret": "v"
+      },
+      {
+        "cls": "IDSSession",
+        "args": [],
+        "sel": "requiredLackOfCapabilities",
+        "ret": "@"
+      },
+      {
+        "cls": "IDSSession",
+        "args": [
+          "@",
+          "@"
+        ],
+        "sel": "setRequiredCapabilities:requiredLackOfCapabilities:",
+        "ret": "v"
+      },
+      {
+        "cls": "IDSGroupSession",
+        "args": [],
+        "sel": "requiredLackOfCapabilities",
+        "ret": "@"
+      },
+      {
+        "cls": "IDSGroupSession",
+        "args": [
+          "@",
+          "@"
+        ],
+        "sel": "setRequiredCapabilities:requiredLackOfCapabilities:",
+        "ret": "v"
+      },
+      {
+        "cls": "IDSSendParameters",
+        "args": [
+          "@"
+        ],
+        "sel": "setRequireLackOfRegistrationProperties:",
+        "ret": "v"
+      },
+      {
+        "cls": "IDSSendParameters",
+        "args": [],
+        "sel": "requireLackOfRegistrationProperties",
+        "ret": "@"
+      },
+      {
+        "cls": "ABVCardParser",
+        "args": [],
+        "sel": "noteLackOfValueForImageData",
+        "ret": "v"
+      },
+      {
+        "cls": "ABVCardParser",
+        "args": [
+          "I"
+        ],
+        "sel": "noteLackOfValueForProperty:",
+        "ret": "v"
+      },
+      {
+        "cls": "ABVCardCardDAVParser",
+        "args": [],
+        "sel": "noteLackOfValueForImageData",
+        "ret": "v"
+      },
+      {
+        "cls": "ABVCardCardDAVParser",
+        "args": [
+          "I"
+        ],
+        "sel": "noteLackOfValueForProperty:",
+        "ret": "v"
+      },
+      {
+        "cls": "MSASConnection",
+        "args": [
+          "@",
+          "@?"
+        ],
+        "sel": "activityIsThrottledByLackOfDiskSpacePersonID:completionBlock:",
+        "ret": "v"
+      },
+      {
+        "cls": "AVTUILogger",
+        "args": [],
+        "sel": "logSingleModeCantSnapshotForLackOfWindow",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveLiveGetSelectGiftInfoDataModel",
+        "args": [
+          "@"
+        ],
+        "sel": "setDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveLiveGetSelectGiftInfoBuffInfoModel",
+        "args": [],
+        "sel": "buffDiamondCount",
+        "ret": "@"
+      },
+      {
+        "cls": "IESLiveLiveGetSelectGiftInfoBuffInfoModel",
+        "args": [
+          "@"
+        ],
+        "sel": "setBuffDiamondCount:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveSendPropsGiftPiperHandler",
+        "args": [],
+        "sel": "p_shouldSkipDiamondCheck",
+        "ret": "B"
+      },
+      {
+        "cls": "IESLiveFantasticGiftGroupSelectionListItem",
+        "args": [
+          "Q"
+        ],
+        "sel": "hasPlentyDiamand:",
+        "ret": "B"
+      },
+      {
+        "cls": "IESLiveFantasticGiftGroupSelectionListItem",
+        "args": [
+          "q"
+        ],
+        "sel": "showLackOfBanlance:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveFantasticGiftGroupSelectionListItem",
+        "args": [],
+        "sel": "realToConsumeDiamond",
+        "ret": "Q"
+      },
+      {
+        "cls": "IESLiveGiftPanelViewModelSendGiftHelper",
+        "args": [
+          "q",
+          "@"
+        ],
+        "sel": "showLackOfBanlance:params:",
+        "ret": "v"
+      },
+      {
+        "cls": "IESLiveGiftPanelViewModelSendGiftHelper",
+        "args": [
+          "Q"
+        ],
+        "sel": "hasPlentyDiamand:",
+        "ret": "B"
+      },
+      {
+        "cls": "IESLiveGiftPanelViewModelSendGiftHelper",
+        "args": [],
+        "sel": "p_shouldSkipDiamondCheck",
+        "ret": "B"
+      },
+      {
+        "cls": "IESLiveGiftPanelViewModelSendGiftHelper",
+        "args": [
+          "Q"
+        ],
+        "sel": "hasPlentyMissionCurrency:",
+        "ret": "B"
+      },
+      {
+        "cls": "IESLiveGiveGiftStore",
+        "args": [],
+        "sel": "p_shouldSkipDiamondCheck",
+        "ret": "B"
+      },
+      {
+        "cls": "IESLiveGiveGiftStore",
+        "args": [],
+        "sel": "recentDiamondCount",
+        "ret": "q"
+      },
+      {
+        "cls": "IESLiveGiveGiftStore",
+        "args": [
+          "q"
+        ],
+        "sel": "setRecentDiamondCount:",
+        "ret": "v"
+      }
+    ],
+    "nativeRoute": false,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 6,
+    "panelCheckSet": [
+      "Helper.hasPlentyDiamand:",
+      "GroupItem.hasPlentyDiamand:",
+      "Helper.p_shouldSkipDiamondCheck",
+      "HTSLiveGiftItem.realToConsumeDiamond",
+      "IESLiveFantasticGiftGroupSelectionListItem.realToConsumeDiamond"
+    ],
+    "checkMethodMapTruncated": true
+  }
+}
