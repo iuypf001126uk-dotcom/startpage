@@ -1,10 +1,10 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "popup_shown"
   },
-  "ts": 1796332062.486273,
+  "ts": 1796332682.5548038,
   "type": "crumb",
-  "v": "1.1.6",
+  "v": "1.1.7",
   "diag": {
     "panelProbes": [],
     "implMethods": [],
@@ -41,19 +41,8 @@
     },
     "scanned": true,
     "diamondClasses": 3,
+    "giftCatalogCount": 0,
     "crumbs": [
-      {
-        "step": "account_done",
-        "ts": 1796331851.2915869
-      },
-      {
-        "step": "launch",
-        "ts": 1796332043.310852
-      },
-      {
-        "step": "config_applied",
-        "ts": 1796332043.311386
-      },
       {
         "step": "popup_shown",
         "ts": 1796332045.8920531
@@ -81,6 +70,18 @@
       {
         "step": "config_applied",
         "ts": 1796332062.484441
+      },
+      {
+        "step": "launch",
+        "ts": 1796332679.864913
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796332679.8660522
+      },
+      {
+        "step": "popup_shown",
+        "ts": 1796332682.5545502
       }
     ],
     "nativeRoute": true,
