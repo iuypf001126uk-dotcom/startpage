@@ -1,6 +1,9 @@
 {
-  "ts": 1796336801.3429132,
-  "type": "diag",
+  "event": {
+    "step": "room_enter"
+  },
+  "ts": 1796336810.717246,
+  "type": "crumb",
   "v": "1.2.0",
   "diag": {
     "panelProbes": [],
@@ -43,10 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "price_done",
-        "ts": 1796335665.6125422
-      },
-      {
         "step": "effect_shown",
         "ts": 1796335665.613173
       },
@@ -81,6 +80,10 @@
       {
         "step": "scan_done",
         "ts": 1796336801.341764
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796336810.716896
       }
     ],
     "panelCheckSkipped": [
