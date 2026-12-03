@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "popup_shown"
+    "step": "config_applied"
   },
-  "ts": 1796332045.892356,
+  "ts": 1796332051.3834429,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -43,26 +43,6 @@
     "diamondClasses": 3,
     "crumbs": [
       {
-        "step": "price_done",
-        "ts": 1796331851.108755
-      },
-      {
-        "step": "effect_shown",
-        "ts": 1796331851.111407
-      },
-      {
-        "step": "account_done",
-        "ts": 1796331851.112565
-      },
-      {
-        "step": "hook_enter",
-        "ts": 1796331851.289083
-      },
-      {
-        "step": "price_done",
-        "ts": 1796331851.2901158
-      },
-      {
         "step": "effect_shown",
         "ts": 1796331851.2912579
       },
@@ -81,6 +61,26 @@
       {
         "step": "popup_shown",
         "ts": 1796332045.8920531
+      },
+      {
+        "step": "popup_enable",
+        "ts": 1796332047.698145
+      },
+      {
+        "step": "scan_done",
+        "ts": 1796332048.2976131
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796332049.406581
+      },
+      {
+        "step": "settings_open",
+        "ts": 1796332050.4332051
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796332051.383189
       }
     ],
     "nativeRoute": true,
