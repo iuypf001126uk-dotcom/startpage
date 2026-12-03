@@ -1,10 +1,10 @@
 {
   "event": {
-    "step": "effect_shown"
+    "step": "config_applied"
   },
-  "ts": 1796335665.4670792,
+  "ts": 1796336783.652693,
   "type": "crumb",
-  "v": "1.1.9",
+  "v": "1.2.0",
   "diag": {
     "panelProbes": [],
     "implMethods": [],
@@ -46,44 +46,44 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "account_done",
-        "ts": 1796335665.134109
-      },
-      {
-        "step": "callback_done",
-        "ts": 1796335665.137126
-      },
-      {
-        "step": "hook_enter",
-        "ts": 1796335665.296742
-      },
-      {
-        "step": "price_done",
-        "ts": 1796335665.298046
-      },
-      {
-        "step": "effect_shown",
-        "ts": 1796335665.299532
-      },
-      {
-        "step": "account_done",
-        "ts": 1796335665.300703
-      },
-      {
-        "step": "callback_done",
-        "ts": 1796335665.304143
-      },
-      {
-        "step": "hook_enter",
-        "ts": 1796335665.463344
-      },
-      {
-        "step": "price_done",
-        "ts": 1796335665.464761
-      },
-      {
         "step": "effect_shown",
         "ts": 1796335665.4663758
+      },
+      {
+        "step": "account_done",
+        "ts": 1796335665.4674559
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796335665.470015
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796335665.611823
+      },
+      {
+        "step": "price_done",
+        "ts": 1796335665.6125422
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796335665.613173
+      },
+      {
+        "step": "account_done",
+        "ts": 1796335665.613638
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796335665.61509
+      },
+      {
+        "step": "launch",
+        "ts": 1796336783.6519818
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796336783.65246
       }
     ],
     "panelCheckSkipped": [
@@ -92,6 +92,7 @@
       "Helper.showLackOfBanlance::absent",
       "Helper.realToConsumeDiamond:absent"
     ],
+    "checkMethodMap": [],
     "nativeRoute": false,
     "skipClasses": [
       "IESLiveSendPropsGiftPiperHandler",
@@ -103,6 +104,7 @@
       "Helper.hasPlentyDiamand:",
       "GroupItem.hasPlentyDiamand:",
       "Helper.p_shouldSkipDiamondCheck"
-    ]
+    ],
+    "checkMethodMapTruncated": false
   }
 }
