@@ -1,0 +1,95 @@
+{
+  "event": {
+    "step": "price_done"
+  },
+  "ts": 1796331800.2830272,
+  "type": "crumb",
+  "v": "1.1.6",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "crumbs": [
+      {
+        "step": "hook_enter",
+        "ts": 1796331799.917368
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331799.918983
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331799.921705
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331799.9226289
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331800.095923
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331800.0966148
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331800.0977921
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331800.098249
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331800.2815151
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331800.2825441
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 2
+  }
+}
