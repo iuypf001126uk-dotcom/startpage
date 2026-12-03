@@ -1,0 +1,102 @@
+{
+  "event": {
+    "result": "fake_ok",
+    "giftID": 10449,
+    "reason": "no_dispatch_method",
+    "balanceAfter": 109999992,
+    "price": 0,
+    "routeBReason": "route_b_no_dispatch",
+    "callbackSkipped": true,
+    "route": "S"
+  },
+  "ts": 1796331834.2970948,
+  "type": "gift",
+  "v": "1.1.6",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "crumbs": [
+      {
+        "step": "effect_shown",
+        "ts": 1796331833.912036
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331833.912857
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331834.105435
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331834.106522
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331834.108984
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331834.110052
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331834.290961
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331834.292426
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331834.295354
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331834.2962341
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 2
+  }
+}
