@@ -1,9 +1,6 @@
 {
-  "event": {
-    "step": "config_applied"
-  },
-  "ts": 1796332051.3834429,
-  "type": "crumb",
+  "ts": 1796332054.837751,
+  "type": "manual",
   "v": "1.1.6",
   "diag": {
     "panelProbes": [],
