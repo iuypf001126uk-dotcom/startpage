@@ -1,0 +1,39 @@
+{
+  "ts": 1796331021.398899,
+  "type": "manual",
+  "v": "1.1.5",
+  "diag": {
+    "scanned": true,
+    "nativeCrashedLastTime": false,
+    "sendGift": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "diamondClasses": 3,
+    "panelProbes": [],
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "implMethods": [],
+    "nativeRoute": true,
+    "appliedConfigVersion": 1
+  }
+}
