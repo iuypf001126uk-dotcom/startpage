@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "popup_enable"
+    "step": "scan_done"
   },
-  "ts": 1796331772.310566,
+  "ts": 1796331776.314341,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -61,6 +61,10 @@
       {
         "step": "popup_enable",
         "ts": 1796331772.310305
+      },
+      {
+        "step": "scan_done",
+        "ts": 1796331776.313559
       }
     ],
     "nativeRoute": true,
