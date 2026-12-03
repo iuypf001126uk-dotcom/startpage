@@ -1,13 +1,9 @@
 {
-  "event": {
-    "price": 0,
-    "giftID": 165,
-    "result": "fellthrough_original"
-  },
-  "ts": 1796329403.4144,
-  "type": "gift",
-  "v": "1.1.2",
+  "ts": 1796330215.560361,
+  "type": "diag",
+  "v": "1.1.4",
   "diag": {
+    "scanned": true,
     "sendGift": true,
     "skipClasses": [
       "IESLiveSendPropsGiftPiperHandler",
@@ -16,6 +12,25 @@
     ],
     "fakeGift": true,
     "diamondClasses": 3,
-    "scanned": true
+    "panelProbes": [],
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "implMethods": []
   }
 }
