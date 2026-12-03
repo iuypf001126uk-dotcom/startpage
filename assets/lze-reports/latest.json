@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "account_done"
+    "step": "config_applied"
   },
-  "ts": 1796331851.291748,
+  "ts": 1796332043.311533,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -43,14 +43,6 @@
     "diamondClasses": 3,
     "crumbs": [
       {
-        "step": "effect_shown",
-        "ts": 1796331850.910752
-      },
-      {
-        "step": "account_done",
-        "ts": 1796331850.911262
-      },
-      {
         "step": "hook_enter",
         "ts": 1796331851.107216
       },
@@ -81,6 +73,14 @@
       {
         "step": "account_done",
         "ts": 1796331851.2915869
+      },
+      {
+        "step": "launch",
+        "ts": 1796332043.310852
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796332043.311386
       }
     ],
     "nativeRoute": true,
