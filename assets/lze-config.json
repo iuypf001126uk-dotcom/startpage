@@ -1,1 +1,72 @@
-{"version":3,"defaults":{"balance":9999999,"balanceOn":true,"entranceFx":true,"level":75,"levelOn":true,"localGift":true,"nativeRoute":false,"rankSync":true,"reportEnabled":true},"giftIdKeys":["giftId","giftID","gift_id","id","ID"],"priceKeys":["giftPrice","diamondCount","diamond_count","diamondPrice","price"],"probeKeywords":["ranklist","audience","member","contribution","wallet","grade","recharge"],"rankArrayKeys":["ranks","list","rank_list","members","audience_list"],"rankPathHints":["ranklist","audience"],"rankScoreKeys":["exactly_score","exactlyScore","score","score_str","scoreStr","contribution_score","contributionScore","contribution"],"remoteDisable":false,"latestVersion":"1.1.7","updateNote":"价格目录版：礼物价格/名称/图标改从礼物目录取，余额随送礼同步递减，钱包与面板等级改写补强","toggles":{"popup":true,"probe":true,"rankPatch":true,"giftHook":true,"diamondHook":true,"skipHook":true,"entranceFx":true,"rankSync":true,"successCallback":true}}
+{
+ "version": 4,
+ "defaults": {
+  "balance": 9999999,
+  "balanceOn": true,
+  "entranceFx": true,
+  "level": 75,
+  "levelOn": true,
+  "localGift": true,
+  "nativeRoute": true,
+  "rankSync": true,
+  "reportEnabled": true
+ },
+ "giftIdKeys": [
+  "giftId",
+  "giftID",
+  "gift_id",
+  "id",
+  "ID"
+ ],
+ "priceKeys": [
+  "giftPrice",
+  "diamondCount",
+  "diamond_count",
+  "diamondPrice",
+  "price"
+ ],
+ "probeKeywords": [
+  "ranklist",
+  "audience",
+  "member",
+  "contribution",
+  "wallet",
+  "grade",
+  "recharge"
+ ],
+ "rankArrayKeys": [
+  "ranks",
+  "list",
+  "rank_list",
+  "members",
+  "audience_list"
+ ],
+ "rankPathHints": [
+  "ranklist",
+  "audience"
+ ],
+ "rankScoreKeys": [
+  "exactly_score",
+  "exactlyScore",
+  "score",
+  "score_str",
+  "scoreStr",
+  "contribution_score",
+  "contributionScore",
+  "contribution"
+ ],
+ "remoteDisable": false,
+ "latestVersion": "1.1.8",
+ "updateNote": "对齐版：面板五件套校验、面板层主拦截、价格读面板礼物模型、原生特效路线修对转正（A→B→S）、成功回调按真实签名放行",
+ "toggles": {
+  "popup": true,
+  "probe": true,
+  "rankPatch": true,
+  "giftHook": true,
+  "diamondHook": true,
+  "skipHook": true,
+  "entranceFx": true,
+  "rankSync": true,
+  "successCallback": true
+ }
+}
