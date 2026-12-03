@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "config_applied"
+    "step": "hook_enter"
   },
-  "ts": 1796335640.307722,
+  "ts": 1796335652.919699,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,10 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "account_done",
-        "ts": 1796335608.164679
-      },
-      {
         "step": "callback_done",
         "ts": 1796335608.168099
       },
@@ -84,6 +80,10 @@
       {
         "step": "config_applied",
         "ts": 1796335640.306325
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796335652.918689
       }
     ],
     "panelCheckSkipped": [
@@ -92,7 +92,7 @@
       "Helper.showLackOfBanlance::absent",
       "Helper.realToConsumeDiamond:absent"
     ],
-    "nativeRoute": true,
+    "nativeRoute": false,
     "skipClasses": [
       "IESLiveSendPropsGiftPiperHandler",
       "IESLiveGiveGiftStore"
