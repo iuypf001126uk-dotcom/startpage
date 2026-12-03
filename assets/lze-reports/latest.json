@@ -1,0 +1,17 @@
+{
+  "v": "1.1.2",
+  "ts": 1796330000,
+  "type": "diag",
+  "diag": {
+    "sendGift": true,
+    "skipClasses": [
+      "SelfTestClass"
+    ],
+    "fakeGift": true,
+    "diamondClasses": 3,
+    "scanned": true
+  },
+  "event": {
+    "probe": "roundtrip-001"
+  }
+}
