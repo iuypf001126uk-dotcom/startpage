@@ -1,0 +1,16 @@
+{
+  "ts": 1796329219.6410542,
+  "type": "diag",
+  "v": "1.1.2",
+  "diag": {
+    "sendGift": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "diamondClasses": 3,
+    "scanned": true
+  }
+}
