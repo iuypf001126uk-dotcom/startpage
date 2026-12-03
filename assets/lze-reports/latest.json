@@ -1,9 +1,17 @@
 {
   "event": {
-    "step": "account_done"
+    "result": "fake_ok",
+    "giftID": 463,
+    "reason": "no_dispatch_method",
+    "balanceAfter": 9990000,
+    "price": 0,
+    "routeBReason": "route_b_no_dispatch",
+    "callbackSkipped": true,
+    "callbackSig": "v36@?0B8@\"GiftSendResponse_Data\"12@\"NSDictionary\"20@\"NSError\"28",
+    "route": "S"
   },
-  "ts": 1796332696.702477,
-  "type": "crumb",
+  "ts": 1796332696.7025661,
+  "type": "gift",
   "v": "1.1.7",
   "diag": {
     "panelProbes": [],
