@@ -1,9 +1,10 @@
 {
-  "ts": 1796330272.135345,
+  "ts": 1796330951.7365088,
   "type": "diag",
-  "v": "1.1.4",
+  "v": "1.1.5",
   "diag": {
     "scanned": true,
+    "nativeCrashedLastTime": false,
     "sendGift": true,
     "skipClasses": [
       "IESLiveSendPropsGiftPiperHandler",
@@ -31,6 +32,8 @@
       "jsbContext",
       "container"
     ],
-    "implMethods": []
+    "implMethods": [],
+    "nativeRoute": false,
+    "appliedConfigVersion": 1
   }
 }
