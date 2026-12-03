@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "popup_enable"
+    "step": "config_applied"
   },
-  "ts": 1796335555.844604,
+  "ts": 1796335558.32323,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,10 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "scan_done",
-        "ts": 1796333972.2179189
-      },
-      {
         "step": "room_enter",
         "ts": 1796333974.23463
       },
@@ -84,6 +80,10 @@
       {
         "step": "popup_enable",
         "ts": 1796335555.843961
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796335558.3228478
       }
     ],
     "panelCheckSkipped": [
@@ -98,7 +98,7 @@
       "IESLiveGiveGiftStore"
     ],
     "fakeGift": true,
-    "appliedConfigVersion": 4,
+    "appliedConfigVersion": 5,
     "panelCheckSet": [
       "Helper.hasPlentyDiamand:",
       "GroupItem.hasPlentyDiamand:",
