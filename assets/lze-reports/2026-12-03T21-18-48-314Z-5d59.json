@@ -1,0 +1,96 @@
+{
+  "event": {
+    "step": "price_done"
+  },
+  "ts": 1796332717.4647741,
+  "type": "crumb",
+  "v": "1.1.7",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "hook_enter",
+        "ts": 1796332717.051975
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332717.052784
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332717.053934
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332717.054349
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332717.269979
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332717.270788
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796332717.272239
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332717.272768
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332717.462626
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332717.464015
+      }
+    ],
+    "nativeRoute": true,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiftPanelViewModelSendGiftHelper",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 3
+  }
+}
