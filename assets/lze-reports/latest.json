@@ -1,9 +1,16 @@
 {
   "event": {
-    "step": "hook_enter"
+    "result": "fake_ok",
+    "giftID": 4339,
+    "reason": "no_dispatch_method",
+    "balanceAfter": 10999999,
+    "price": 0,
+    "routeBReason": "route_b_no_dispatch",
+    "callbackSkipped": true,
+    "route": "S"
   },
-  "ts": 1796331782.005073,
-  "type": "crumb",
+  "ts": 1796331782.006987,
+  "type": "gift",
   "v": "1.1.6",
   "diag": {
     "panelProbes": [],
@@ -43,10 +50,6 @@
     "diamondClasses": 3,
     "crumbs": [
       {
-        "step": "launch",
-        "ts": 1796331764.836957
-      },
-      {
         "step": "config_applied",
         "ts": 1796331764.837719
       },
@@ -73,6 +76,18 @@
       {
         "step": "hook_enter",
         "ts": 1796331782.004801
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331782.0052118
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331782.006541
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331782.006767
       }
     ],
     "nativeRoute": true,
