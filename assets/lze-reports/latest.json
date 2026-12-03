@@ -1,10 +1,10 @@
 {
   "event": {
     "price": 0,
-    "giftID": 436,
+    "giftID": 3992,
     "result": "fellthrough_original"
   },
-  "ts": 1796329232.556926,
+  "ts": 1796329238.212709,
   "type": "gift",
   "v": "1.1.2",
   "diag": {
