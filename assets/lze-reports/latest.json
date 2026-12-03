@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "launch"
+    "step": "config_applied"
   },
-  "ts": 1796333949.730418,
+  "ts": 1796333949.731176,
   "type": "crumb",
   "v": "1.1.8",
   "diag": {
@@ -44,10 +44,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "account_done",
-        "ts": 1796332718.833479
-      },
-      {
         "step": "hook_enter",
         "ts": 1796332719.023357
       },
@@ -82,6 +78,10 @@
       {
         "step": "launch",
         "ts": 1796333949.730174
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796333949.730928
       }
     ],
     "nativeRoute": true,
