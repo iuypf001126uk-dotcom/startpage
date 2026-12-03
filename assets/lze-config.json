@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "defaults": {
     "balance": 9999999,
     "balanceOn": true,
@@ -56,8 +56,8 @@
     "contribution"
   ],
   "remoteDisable": false,
-  "latestVersion": "1.1.9",
-  "updateNote": "止损版：撤除 init 实例捕获、路线改回自绘为主（原生特效退回实验开关默认关）、五件套签名全核对并加远程分段开关（panelCheckSet/panelHook）",
+  "latestVersion": "1.2.0",
+  "updateNote": "定位版：全域签名扫描抓 41.3.0 余额校验方法真实类名与签名（diag 新增 checkMethodMap）、面板对象全量转储定位价格（gift 事件新增 panelDump/priceSource）、hasPlentyDiamand 装钩判据放宽、showLack/realConsume 扫描到其他类时自动补装",
   "toggles": {
     "popup": true,
     "probe": true,
