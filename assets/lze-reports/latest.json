@@ -1,6 +1,9 @@
 {
-  "ts": 1796332054.837751,
-  "type": "manual",
+  "event": {
+    "step": "config_applied"
+  },
+  "ts": 1796332062.486273,
+  "type": "crumb",
   "v": "1.1.6",
   "diag": {
     "panelProbes": [],
@@ -40,10 +43,6 @@
     "diamondClasses": 3,
     "crumbs": [
       {
-        "step": "effect_shown",
-        "ts": 1796331851.2912579
-      },
-      {
         "step": "account_done",
         "ts": 1796331851.2915869
       },
@@ -78,6 +77,10 @@
       {
         "step": "config_applied",
         "ts": 1796332051.383189
+      },
+      {
+        "step": "config_applied",
+        "ts": 1796332062.484441
       }
     ],
     "nativeRoute": true,
