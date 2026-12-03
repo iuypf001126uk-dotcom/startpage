@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "checkset_called:skipDiamondCheck"
+    "step": "callback_done"
   },
-  "ts": 1796335569.111333,
+  "ts": 1796335623.410719,
   "type": "crumb",
   "v": "1.1.9",
   "diag": {
@@ -46,44 +46,44 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "config_applied",
-        "ts": 1796334347.437926
+        "step": "hook_enter",
+        "ts": 1796335608.1609159
       },
       {
-        "step": "scan_done",
-        "ts": 1796334368.964726
+        "step": "price_done",
+        "ts": 1796335608.161861
       },
       {
-        "step": "launch",
-        "ts": 1796335551.626086
+        "step": "effect_shown",
+        "ts": 1796335608.163506
       },
       {
-        "step": "config_applied",
-        "ts": 1796335551.627703
+        "step": "account_done",
+        "ts": 1796335608.164679
       },
       {
-        "step": "popup_shown",
-        "ts": 1796335554.311592
+        "step": "callback_done",
+        "ts": 1796335608.168099
       },
       {
-        "step": "popup_enable",
-        "ts": 1796335555.843961
+        "step": "hook_enter",
+        "ts": 1796335623.4029799
       },
       {
-        "step": "config_applied",
-        "ts": 1796335558.3228478
+        "step": "price_done",
+        "ts": 1796335623.404613
       },
       {
-        "step": "scan_done",
-        "ts": 1796335564.384779
+        "step": "effect_shown",
+        "ts": 1796335623.4065552
       },
       {
-        "step": "room_enter",
-        "ts": 1796335565.002336
+        "step": "account_done",
+        "ts": 1796335623.407463
       },
       {
-        "step": "checkset_called:skipDiamondCheck",
-        "ts": 1796335569.111021
+        "step": "callback_done",
+        "ts": 1796335623.40998
       }
     ],
     "panelCheckSkipped": [
