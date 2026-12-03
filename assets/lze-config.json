@@ -1,72 +1,74 @@
 {
- "version": 4,
- "defaults": {
-  "balance": 9999999,
-  "balanceOn": true,
-  "entranceFx": true,
-  "level": 75,
-  "levelOn": true,
-  "localGift": true,
-  "nativeRoute": true,
-  "rankSync": true,
-  "reportEnabled": true
- },
- "giftIdKeys": [
-  "giftId",
-  "giftID",
-  "gift_id",
-  "id",
-  "ID"
- ],
- "priceKeys": [
-  "giftPrice",
-  "diamondCount",
-  "diamond_count",
-  "diamondPrice",
-  "price"
- ],
- "probeKeywords": [
-  "ranklist",
-  "audience",
-  "member",
-  "contribution",
-  "wallet",
-  "grade",
-  "recharge"
- ],
- "rankArrayKeys": [
-  "ranks",
-  "list",
-  "rank_list",
-  "members",
-  "audience_list"
- ],
- "rankPathHints": [
-  "ranklist",
-  "audience"
- ],
- "rankScoreKeys": [
-  "exactly_score",
-  "exactlyScore",
-  "score",
-  "score_str",
-  "scoreStr",
-  "contribution_score",
-  "contributionScore",
-  "contribution"
- ],
- "remoteDisable": false,
- "latestVersion": "1.1.8",
- "updateNote": "对齐版：面板五件套校验、面板层主拦截、价格读面板礼物模型、原生特效路线修对转正（A→B→S）、成功回调按真实签名放行",
- "toggles": {
-  "popup": true,
-  "probe": true,
-  "rankPatch": true,
-  "giftHook": true,
-  "diamondHook": true,
-  "skipHook": true,
-  "entranceFx": true,
-  "rankSync": true,
-  "successCallback": true
- }
+  "version": 5,
+  "defaults": {
+    "balance": 9999999,
+    "balanceOn": true,
+    "entranceFx": true,
+    "level": 75,
+    "levelOn": true,
+    "localGift": true,
+    "nativeRoute": false,
+    "rankSync": true,
+    "reportEnabled": true
+  },
+  "giftIdKeys": [
+    "giftId",
+    "giftID",
+    "gift_id",
+    "id",
+    "ID"
+  ],
+  "priceKeys": [
+    "giftPrice",
+    "diamondCount",
+    "diamond_count",
+    "diamondPrice",
+    "price"
+  ],
+  "probeKeywords": [
+    "ranklist",
+    "audience",
+    "member",
+    "contribution",
+    "wallet",
+    "grade",
+    "recharge"
+  ],
+  "rankArrayKeys": [
+    "ranks",
+    "list",
+    "rank_list",
+    "members",
+    "audience_list"
+  ],
+  "rankPathHints": [
+    "ranklist",
+    "audience"
+  ],
+  "rankScoreKeys": [
+    "exactly_score",
+    "exactlyScore",
+    "score",
+    "score_str",
+    "scoreStr",
+    "contribution_score",
+    "contributionScore",
+    "contribution"
+  ],
+  "remoteDisable": false,
+  "latestVersion": "1.1.9",
+  "updateNote": "止损版：撤除 init 实例捕获、路线改回自绘为主（原生特效退回实验开关默认关）、五件套签名全核对并加远程分段开关（panelCheckSet/panelHook）",
+  "toggles": {
+    "popup": true,
+    "probe": true,
+    "rankPatch": true,
+    "giftHook": true,
+    "diamondHook": true,
+    "skipHook": true,
+    "entranceFx": true,
+    "rankSync": true,
+    "successCallback": true,
+    "panelCheckSet": true,
+    "panelHook": true
+  }
 }
