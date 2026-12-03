@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "scan_done"
+    "step": "hook_enter"
   },
-  "ts": 1796331776.314341,
+  "ts": 1796331782.005073,
   "type": "crumb",
   "v": "1.1.6",
   "diag": {
@@ -65,6 +65,14 @@
       {
         "step": "scan_done",
         "ts": 1796331776.313559
+      },
+      {
+        "step": "room_enter",
+        "ts": 1796331778.794409
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331782.004801
       }
     ],
     "nativeRoute": true,
