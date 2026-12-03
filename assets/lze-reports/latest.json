@@ -1,16 +1,9 @@
 {
   "event": {
-    "result": "fake_ok",
-    "giftID": 4339,
-    "reason": "no_dispatch_method",
-    "balanceAfter": 10999999,
-    "price": 0,
-    "routeBReason": "route_b_no_dispatch",
-    "callbackSkipped": true,
-    "route": "S"
+    "step": "account_done"
   },
-  "ts": 1796331782.006987,
-  "type": "gift",
+  "ts": 1796331788.0341969,
+  "type": "crumb",
   "v": "1.1.6",
   "diag": {
     "panelProbes": [],
@@ -50,44 +43,44 @@
     "diamondClasses": 3,
     "crumbs": [
       {
-        "step": "config_applied",
-        "ts": 1796331764.837719
-      },
-      {
-        "step": "popup_shown",
-        "ts": 1796331767.823997
-      },
-      {
-        "step": "config_applied",
-        "ts": 1796331771.5467649
-      },
-      {
-        "step": "popup_enable",
-        "ts": 1796331772.310305
-      },
-      {
-        "step": "scan_done",
-        "ts": 1796331776.313559
-      },
-      {
-        "step": "room_enter",
-        "ts": 1796331778.794409
-      },
-      {
-        "step": "hook_enter",
-        "ts": 1796331782.004801
-      },
-      {
-        "step": "price_done",
-        "ts": 1796331782.0052118
-      },
-      {
         "step": "effect_shown",
         "ts": 1796331782.006541
       },
       {
         "step": "account_done",
         "ts": 1796331782.006767
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331785.5552711
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331785.55651
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331785.560135
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331785.561008
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796331788.030308
+      },
+      {
+        "step": "price_done",
+        "ts": 1796331788.0311332
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796331788.033311
+      },
+      {
+        "step": "account_done",
+        "ts": 1796331788.0338302
       }
     ],
     "nativeRoute": true,
