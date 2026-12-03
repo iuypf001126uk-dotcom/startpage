@@ -1,0 +1,108 @@
+{
+  "event": {
+    "step": "effect_shown"
+  },
+  "ts": 1796335654.794491,
+  "type": "crumb",
+  "v": "1.1.9",
+  "diag": {
+    "panelProbes": [],
+    "implMethods": [],
+    "sendGift": true,
+    "nativeCrashedLastTime": false,
+    "paramProps": [
+      "type",
+      "senderAvatars",
+      "giftID",
+      "title",
+      "describe",
+      "comboCount",
+      "backgroundImage",
+      "iconImage",
+      "duration",
+      "giftPrice",
+      "userID",
+      "secUserID",
+      "iesec_PuzzleJSBContext",
+      "extraDictionary",
+      "jsbContext",
+      "container"
+    ],
+    "remoteToggles": {
+      "probe": true,
+      "giftHook": true,
+      "entranceFx": true,
+      "panelHook": true,
+      "skipHook": true,
+      "rankPatch": true,
+      "diamondHook": true,
+      "rankSync": true,
+      "popup": true,
+      "successCallback": true,
+      "panelCheckSet": true
+    },
+    "scanned": true,
+    "diamondClasses": 3,
+    "giftCatalogCount": 0,
+    "crumbs": [
+      {
+        "step": "account_done",
+        "ts": 1796335654.2598948
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796335654.263207
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796335654.5741482
+      },
+      {
+        "step": "price_done",
+        "ts": 1796335654.5759401
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796335654.577466
+      },
+      {
+        "step": "account_done",
+        "ts": 1796335654.5787601
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796335654.581732
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796335654.790814
+      },
+      {
+        "step": "price_done",
+        "ts": 1796335654.792247
+      },
+      {
+        "step": "effect_shown",
+        "ts": 1796335654.793705
+      }
+    ],
+    "panelCheckSkipped": [
+      "Helper.hasPlentyDiamand::sig",
+      "GroupItem.hasPlentyDiamand::sig",
+      "Helper.showLackOfBanlance::absent",
+      "Helper.realToConsumeDiamond:absent"
+    ],
+    "nativeRoute": false,
+    "skipClasses": [
+      "IESLiveSendPropsGiftPiperHandler",
+      "IESLiveGiveGiftStore"
+    ],
+    "fakeGift": true,
+    "appliedConfigVersion": 5,
+    "panelCheckSet": [
+      "Helper.hasPlentyDiamand:",
+      "GroupItem.hasPlentyDiamand:",
+      "Helper.p_shouldSkipDiamondCheck"
+    ]
+  }
+}
