@@ -1,6 +1,6 @@
 {
-  "ts": 1796330993.152409,
-  "type": "diag",
+  "ts": 1796331022.582021,
+  "type": "manual",
   "v": "1.1.5",
   "diag": {
     "scanned": true,
@@ -33,7 +33,7 @@
       "container"
     ],
     "implMethods": [],
-    "nativeRoute": false,
+    "nativeRoute": true,
     "appliedConfigVersion": 1
   }
 }
