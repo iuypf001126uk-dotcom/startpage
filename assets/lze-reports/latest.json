@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "effect_shown"
+    "step": "price_done"
   },
-  "ts": 1796332703.9415479,
+  "ts": 1796332705.631834,
   "type": "crumb",
   "v": "1.1.7",
   "diag": {
@@ -44,18 +44,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "price_done",
-        "ts": 1796332696.700495
-      },
-      {
-        "step": "effect_shown",
-        "ts": 1796332696.701952
-      },
-      {
-        "step": "account_done",
-        "ts": 1796332696.702276
-      },
-      {
         "step": "hook_enter",
         "ts": 1796332698.752739
       },
@@ -82,6 +70,18 @@
       {
         "step": "effect_shown",
         "ts": 1796332703.9411821
+      },
+      {
+        "step": "account_done",
+        "ts": 1796332703.941677
+      },
+      {
+        "step": "hook_enter",
+        "ts": 1796332705.630293
+      },
+      {
+        "step": "price_done",
+        "ts": 1796332705.631359
       }
     ],
     "nativeRoute": true,
