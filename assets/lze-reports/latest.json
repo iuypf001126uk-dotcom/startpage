@@ -1,8 +1,8 @@
 {
   "event": {
-    "step": "account_done"
+    "step": "launch"
   },
-  "ts": 1796336847.4231439,
+  "ts": 1796392779.237649,
   "type": "crumb",
   "v": "1.2.0",
   "diag": {
@@ -46,14 +46,6 @@
     "giftCatalogCount": 0,
     "crumbs": [
       {
-        "step": "effect_shown",
-        "ts": 1796336826.555495
-      },
-      {
-        "step": "account_done",
-        "ts": 1796336826.556566
-      },
-      {
         "step": "callback_done",
         "ts": 1796336826.559208
       },
@@ -84,6 +76,14 @@
       {
         "step": "account_done",
         "ts": 1796336847.422874
+      },
+      {
+        "step": "callback_done",
+        "ts": 1796336847.424303
+      },
+      {
+        "step": "launch",
+        "ts": 1796392779.237181
       }
     ],
     "panelCheckSkipped": [
