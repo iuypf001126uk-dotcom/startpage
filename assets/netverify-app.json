@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
-  "notes": "修复生成页分段控件叠影与点了没反应；新增远程更新、主题三档切换；全站品牌绿视觉与分层背景，概览改卡片仪表盘。",
-  "ipa": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/startpage@main/assets/netverify-console-1.1.ipa"
+  "version": "1.2",
+  "notes": "修复配置编辑页标题与输入框重叠、二级页不再显示大标题和底部页签；「更新弹窗风格」新增弹窗样张预览，点选即时对比；弹窗背景图等地址类配置支持从相册直接上传图片并预览。",
+  "ipa": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/startpage@main/assets/netverify-console-1.2.ipa"
 }
