@@ -30,7 +30,7 @@ NODE_MIRROR_PRIMARY="https://npmmirror.com/mirrors/node"
 NODE_MIRROR_FALLBACK="https://registry.npmmirror.com/-/binary/node"
 
 # purge 发行包：由 startpage 仓库 assets/dsh-migration/ 分发（jsDelivr）
-PURGE_TGZ_URL="__PURGE_TGZ_URL__"
+PURGE_TGZ_URL="https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/startpage@main/assets/dsh-migration/dsh-purge-community-1.7.26.tgz"
 PURGE_TGZ_SHA256="a72948e4bec4a8428cc64112bbb82e25c7a6007be06f172d55153284ae9f017d"
 PURGE_TGZ_FILE="/root/dsh-bootstrap/dsh-purge-community-1.7.26.tgz"
 
