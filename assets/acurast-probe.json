@@ -6,6 +6,13 @@
         "selftest": true,
         "n": 1
       }
+    },
+    {
+      "receivedAt": "2026-12-07T11:45:49.124Z",
+      "data": {
+        "stage": "local-sim",
+        "ip": "1.2.3.4"
+      }
     }
   ]
 }
